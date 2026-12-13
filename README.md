@@ -1,4 +1,4 @@
-# Moto05
+¹# Moto05
 This is a program to flash original Android 
 in Motorola G05. Is for Linux (mint)
 the programs needs to be installed in the
@@ -8,4 +8,5 @@ must have developer permission OEM unlock and UsB debugging on. Then adb devices
 Then must be put power of in the options and await 5 seconds. Unplug the phone and await the seconds. 
 Then run the flash. The flash will make a copy of boot0 and boot1 prior to flash and check it against the new img to flash, if are different will request confirmation to proceed. This sftr gain fastboot flash permission.
 The program to flash must be stared with phone off and unplugged, when computer request, plug the phone.
+IS IMPORTANT THE STRUCTURE OF THE PROGRAM MUST HAVE A DIRECTORY FOR EXAMPLE /moto05/ IN IT MUST HAVE TWO DIRECTORIES ONE WITH THE FILES TO FLASH AND THE CHECK PROGRAM AND FLASH PROGRAM OTHER FOR THE TANUKI PROGRAM USED TO FLASH SO THIS MUST BE UNZIPPED INTO /moto05/ AND NOT IN THE IMG DIRECTORY.
 IS UNFINISHED I HAVE PROBLEMS WITH THE HAND SHAKE, THE COMPUTER DON'T RECOGNIZE THE VENDOR ADDRESS TO REACH PROCESSOR AND ONLY TAKE CAHRGE ADDRESS AND WAKE UP ADDRESS. CAN BE BECAUSE OF CABLE AND LOW CURRENT OF IDLE SLEEP MODE. I HAVE TO CHANGE THE CABLE.
