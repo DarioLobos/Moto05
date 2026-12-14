@@ -5,6 +5,7 @@ the programs needs to be installed in the
 folder where the img are.
 Uno program is to check the integrity of files to flash according the key. And to check current structure of the phone. Where are placed and the order to flash.Must be run with sudo and passing the attributes to all involved files with chmod + . Also must be run in bootloaderD this is 
 must have developer permission OEM unlock and UsB debugging on. Then adb devices , adb reboot recovery, the manually with +-!Vol keys select fastboot and press power. After that press the check program. If all is ok can be used the flash because order to flash and integrity of files are correct.
+Program have two antumbra, one must be in the directory that are flash program and img files. the other is included into the tanuki directory and only read. Despite of the same name are different. keep them as it is.
 Then must be put power of in the options and await 5 seconds. Unplug the phone and await the seconds. 
 Then run the flash. The flash will make a copy of boot0 and boot1 prior to flash and check it against the new img to flash, if are different will request confirmation to proceed. This sftr gain fastboot flash permission.
 The program to flash must be stared with phone off and unplugged, when computer request, plug the phone.
